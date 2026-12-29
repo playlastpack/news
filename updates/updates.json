@@ -1,12 +1,12 @@
 {
  "app": {
-  "version": "0.7.6",
-  "file": "app-0.7.6.locked",
+  "version": "0.7.7",
+  "file": "app-0.7.7.locked",
   "size": 4802916,
-  "sha": "d1987b5fae62c4897e4bcf92093e1c5ddd02b64cadbe3d5b63e7ff4ba958299b",
-  "text": "Goggles Setup has its own picture on the Games page, next to your games. Press it for the steps, or send the setup to your computer from there.",
+  "sha": "b523fcc56df805464383c5f26a8a122722fc5a5406aff4dc4eba7b3dcd7fb123",
+  "text": "Every game, and the app itself, now says if it is the latest released version. When the app cannot check, it says so.",
   "keys": {
-   "app": "fZylycrPeXRhLV96P0Ps2LXhGuQiRhnzKBOfjZ8wFlvKa0DqPcmOfw0qvykAy18gr8+UyO8dkVHxfAoP"
+   "app": "3kmZx/iuFXC++g5WOeRmyVKbTLBgtSspIvY0+nNb8iLQzW4uLiR85t1CCYFFUR4NqHg2A66LG1R4zImQ"
   }
  }
 }
