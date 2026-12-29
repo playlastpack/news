@@ -1,12 +1,12 @@
 {
  "app": {
-  "version": "0.7.7",
-  "file": "app-0.7.7.locked",
+  "version": "0.7.8",
+  "file": "app-0.7.8.locked",
   "size": 4802916,
-  "sha": "b523fcc56df805464383c5f26a8a122722fc5a5406aff4dc4eba7b3dcd7fb123",
-  "text": "Every game, and the app itself, now says if it is the latest released version. When the app cannot check, it says so.",
+  "sha": "8ee6b6d6f6428dad8dd43c45f196f227318572768e05c9a239bd685fd4eb5e38",
+  "text": "In a fight, Back asks first, so a slip of the thumb no longer ends it.",
   "keys": {
-   "app": "3kmZx/iuFXC++g5WOeRmyVKbTLBgtSspIvY0+nNb8iLQzW4uLiR85t1CCYFFUR4NqHg2A66LG1R4zImQ"
+   "app": "gsC/y2oluk6lkngGYETySQrO9TKJ9O9fVUSJe7g52aPQkiuYilBnrhBrQc50Dk6iH6yGihTkB0HN782f"
   }
  }
 }
