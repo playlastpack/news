@@ -1,0 +1,11 @@
+{
+ "app": {
+  "version": "0.7.3",
+  "file": "app-0.7.3.locked",
+  "size": 4704532,
+  "sha": "2fe0687d70880378a8eaad1c98d5aa855c41356cc967ce1f5a2af35c8efb1c56",
+  "keys": {
+   "app": "rxK4MfYVOfUjw1U0YvppF75O3FrnvI18yYxXGaaV42Lhbyp5O+YnwO+zpi/Jh3I9lCZl1w9aqFllO7NV"
+  }
+ }
+}
