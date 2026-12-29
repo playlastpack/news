@@ -1,11 +1,12 @@
 {
  "app": {
-  "version": "0.7.3",
-  "file": "app-0.7.3.locked",
-  "size": 4704532,
-  "sha": "2fe0687d70880378a8eaad1c98d5aa855c41356cc967ce1f5a2af35c8efb1c56",
+  "version": "0.7.4",
+  "file": "app-0.7.4.locked",
+  "size": 4753684,
+  "sha": "7cba6bb9cc4465595ca513fd7fc4c51fc98861f15c8785c09198ecb90a3448ff",
+  "text": "The app says what is new in an update. About explains updates, your files and your safety.",
   "keys": {
-   "app": "rxK4MfYVOfUjw1U0YvppF75O3FrnvI18yYxXGaaV42Lhbyp5O+YnwO+zpi/Jh3I9lCZl1w9aqFllO7NV"
+   "app": "GUpCrJJXMrpJfw4Rgm8Nd7xZ2RKGyt4st/bZ5/0MTKCMtt0cuVjyQ2UWMdegji6Z9zcTSkFzzUAb9xOl"
   }
  }
 }
