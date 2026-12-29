@@ -1,12 +1,12 @@
 {
  "app": {
-  "version": "0.7.4",
-  "file": "app-0.7.4.locked",
-  "size": 4753684,
-  "sha": "7cba6bb9cc4465595ca513fd7fc4c51fc98861f15c8785c09198ecb90a3448ff",
-  "text": "The app says what is new in an update. About explains updates, your files and your safety.",
+  "version": "0.7.5",
+  "file": "app-0.7.5.locked",
+  "size": 4811108,
+  "sha": "d69d26440f45d12da066cc14d1d600a8314eb5b07c50f59ec18713d7689f4bee",
+  "text": "Goggles Setup now has its own picture on the Games page, next to your games. Press it for the steps, or send the setup to your computer from there.",
   "keys": {
-   "app": "GUpCrJJXMrpJfw4Rgm8Nd7xZ2RKGyt4st/bZ5/0MTKCMtt0cuVjyQ2UWMdegji6Z9zcTSkFzzUAb9xOl"
+   "app": "IOG//tiwFBoZ4aFwRT55isZWcYXFtCmOv6U69bHzpsmXhUYkcqssvU2IJo2dRhNhPNdgf8xbjOz1/pN+"
   }
  }
 }
