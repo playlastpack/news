@@ -1,12 +1,12 @@
 {
  "app": {
-  "version": "0.8.22",
-  "file": "app-0.8.22.locked",
+  "version": "0.8.23",
+  "file": "app-0.8.23.locked",
   "size": 18497265,
-  "sha": "08fa959fd51a1bc12a23d6486db78ea6f69fe063db736d0215eaac2ff387ff46",
-  "text": "On small phones the fire buttons no longer cover Stop in FPV Sluggers. The wiki inside the app is up to date.",
+  "sha": "981ce7565379888accee7c8cd2261248cff0382ae03865ad49740798f35b6f78",
+  "text": "Play always looks for your goggles first. While test versions are on, FPV Sluggers can be tried with this phone’s camera. The button is on its page. A download goes on when Android rebuilds the app’s screen.",
   "keys": {
-   "app": "2QEh3at2Ug/ufCZlI5IRTcOZsv92ln+BBRYQokxM1wjt4+/tpYX0C/1qfal2gZbAn8ST3zzwyxe1L+MH"
+   "app": "4D8Zabr/ZB26dYRydbWM0F2V2QASr1QEWmPLWyurizya1iH9VxiLEWVRECouXeOeNCTmApKp6fZEJtId"
   }
  },
  "fpv-sluggers": {
