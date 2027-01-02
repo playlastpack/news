@@ -1,12 +1,12 @@
 {
  "app": {
-  "version": "0.8.23",
-  "file": "app-0.8.23.locked",
+  "version": "0.8.24",
+  "file": "app-0.8.24.locked",
   "size": 18497265,
-  "sha": "981ce7565379888accee7c8cd2261248cff0382ae03865ad49740798f35b6f78",
-  "text": "Play always looks for your goggles first. While test versions are on, FPV Sluggers can be tried with this phone’s camera. The button is on its page. A download goes on when Android rebuilds the app’s screen.",
+  "sha": "0f17490d7fbf1e20a008456dff2cbb6031ee1b2d352abb3a1900463729fe4f33",
+  "text": "A page that asks for a file can now open one from your phone. Android shows its list of files and you pick one. The wiki inside the app is up to date.",
   "keys": {
-   "app": "4D8Zabr/ZB26dYRydbWM0F2V2QASr1QEWmPLWyurizya1iH9VxiLEWVRECouXeOeNCTmApKp6fZEJtId"
+   "app": "kwC/3sBdu1bTFE1w3B6CLo6K49vm3tNGcFbH2EE+tlZMm03qbNXGxN57JnM1eneXeVR/aT954tzmLsxd"
   }
  },
  "fpv-sluggers": {
